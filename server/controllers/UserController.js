@@ -104,7 +104,7 @@ export const deleteUser = async (req, res) => {
       await UserModel.findByIdAndDelete(id);
       res.status(200).json("User Deleted Successfully!");
     } catch (error) {
-      res.status(500).json(err);
+      res.status(500).json(error);
     }
   } else {
     res.status(403).json("Access Denied!");
